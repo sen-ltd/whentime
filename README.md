@@ -71,3 +71,10 @@ The aliases are intentionally a flat table rather than a fuzzy matcher. Real tim
 ## License
 
 MIT
+
+<!-- sen-publish:links -->
+## Links
+
+- 📝 記事: https://qiita.com/sen-ltd/items/9091379a622a8b7bfd78
+- 📝 dev.to: https://dev.to/sendotltd/a-150-line-whentime-tokyo-london-ny-cli-in-rust-and-why-you-need-iana-tzdata-not-utc-n-2l6c
+<!-- /sen-publish:links -->
