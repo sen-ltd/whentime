@@ -1,0 +1,22 @@
+[package]
+name = "whentime"
+version = "0.1.0"
+edition = "2021"
+description = "Show current local time across multiple cities, with the offset from your own zone"
+license = "MIT"
+
+[dependencies]
+clap = { version = "4", features = ["derive"] }
+chrono = { version = "0.4", default-features = false, features = ["clock", "std"] }
+chrono-tz = { version = "0.10", default-features = false }
+
+[dev-dependencies]
+assert_cmd = "2"
+predicates = "3"
+
+[profile.release]
+strip = true
+lto = true
+codegen-units = 1
+opt-level = "z"
+panic = "abort"
